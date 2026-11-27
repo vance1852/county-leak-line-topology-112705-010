@@ -1,0 +1,47 @@
+{
+  "segments": {
+    "s1": {
+      "length_m": 10,
+      "areas": [
+        "north"
+      ]
+    },
+    "s2": {
+      "length_m": 12,
+      "areas": [
+        "north",
+        "middle"
+      ],
+      "cuts_m": [
+        6
+      ]
+    },
+    "s3": {
+      "length_m": 10,
+      "areas": [
+        "south"
+      ]
+    }
+  },
+  "harnesses": {
+    "H1": {
+      "end_A": [
+        "s1",
+        "s2"
+      ],
+      "end_B": [
+        "-s2",
+        "-s1"
+      ]
+    },
+    "H2": {
+      "end_A": [
+        "-s2"
+      ],
+      "end_B": [
+        "s3"
+      ]
+    }
+  },
+  "dry_s": 30
+}

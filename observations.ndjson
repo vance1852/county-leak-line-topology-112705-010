@@ -1,0 +1,16 @@
+{"seq": 1, "at": 0, "device": "tech", "kind": "connect", "harness": "H1", "endpoints": ["end_A", "end_B"]}
+{"seq": 2, "at": 1, "device": "end_A", "kind": "continuity", "harness": "H1", "length_m": 22}
+{"seq": 3, "at": 1, "device": "end_B", "kind": "continuity", "harness": "H1", "length_m": 22}
+{"seq": 4, "at": 7, "device": "end_A", "kind": "wet", "harness": "H1", "distance_m": [15, 18], "id": "w1"}
+{"seq": 5, "at": 8, "device": "end_B", "kind": "wet", "harness": "H1", "distance_m": [4, 8], "id": "w2"}
+{"seq": 6, "at": 9, "device": "desk", "kind": "move_books", "zone": "north", "id": "mv-1", "stage": "received"}
+{"seq": 7, "at": 12, "device": "tech", "kind": "isolated", "segment": "s1", "harness": "H1"}
+{"seq": 8, "at": 13, "device": "tech", "kind": "connect", "harness": "H2", "endpoints": ["end_A", "end_B"]}
+{"seq": 9, "at": 14, "device": "end_A", "kind": "continuity", "harness": "H2", "length_m": 12}
+{"seq": 10, "at": 14, "device": "end_B", "kind": "continuity", "harness": "H2", "length_m": 10}
+{"seq": 11, "at": 16, "device": "end_A", "kind": "wet", "harness": "H2", "distance_m": [4, 8], "id": "w3"}
+{"seq": 12, "at": 17, "device": "end_A", "kind": "wet", "harness": "H1", "distance_m": [14, 18], "observed_at": 7, "id": "w1-copy"}
+{"seq": 13, "at": 22, "device": "desk", "kind": "move_books", "zone": "north", "id": "mv-1", "stage": "done"}
+{"seq": 14, "at": 57, "device": "end_A", "kind": "dry", "harness": "H2", "segment": "s2", "within": [0, 6], "from": 23, "until": 57}
+{"seq": 15, "at": 70, "device": "end_B", "kind": "dry", "harness": "H2", "segment": "s3", "within": [0, 10], "from": 34, "until": 70}
+{"seq": 16, "at": 74, "device": "desk", "kind": "move_books", "zone": "middle", "id": "mv-2", "stage": "received"}
